@@ -6,6 +6,7 @@ I build web interfaces, Python utilities and SQL projects. My public repos inclu
 
 | Project | Start here |
 | --- | --- |
+| [Auto Service Studio](https://github.com/ISARTRASI/auto-service-studio) | Offline automotive assistant: CSV signal charts, SHA-256 file checks and JSON reports. No connection to the vehicle. |
 | [Operations Analysis Lab](https://github.com/ISARTRASI/operations-analysis-lab) | Tested SQLite queries, data validation checks and a [three-part SQL exercise](https://github.com/ISARTRASI/operations-analysis-lab/tree/main/sql-warmup) with expected outputs. |
 | [Identity Data Quality](https://github.com/ISARTRASI/identity-data-quality) | Python and SQLite API demo: input normalization, safe retries and status history on synthetic data. |
 | [Local AI Studio](https://github.com/ISARTRASI/local-ai-studio) | A localhost chat UI for Ollama with a Python HTTP gateway and smoke tests. |
