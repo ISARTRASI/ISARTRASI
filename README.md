@@ -12,7 +12,7 @@ I turn operational problems into clear workflows, data checks and small, testabl
 
 ## Open-source learning
 
-[VPNSARAH](https://github.com/ISARTRASI/VPNSARAH) is an independent fork of WireGuard Apple. My changes are limited to app presentation and build documentation; the VPN implementation remains upstream WireGuard.
+[VPNSARAH](https://github.com/ISARTRASI/VPNSARAH) is an independent fork of WireGuard Apple. Fork changes cover app presentation, macOS SDK compatibility and build documentation. The VPN implementation remains upstream WireGuard.
 
 ## Other interests
 
