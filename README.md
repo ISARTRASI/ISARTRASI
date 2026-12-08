@@ -1,36 +1,15 @@
-# isartarsi
+# Artem Busovikov / ISARTRASI
 
-Разрабатываю мобильные игры и продуктовые прототипы: от короткой проверяемой гипотезы до работающего MVP.
+I turn operational problems into clear workflows, data checks and small, testable prototypes. My background is in US freight coordination, industrial maintenance records and procurement. I work with Excel and 1C, and use Python and SQL to explore ways to make routine checks more reliable.
 
-Product-minded developer building mobile games and practical prototypes with Unity, C#, and Python.
+## Selected projects
 
-## Сейчас в работе
+| Project | What to look at |
+| --- | --- |
+| [Identity Data Quality Lab](https://github.com/kv0ntor-debug/identity-data-quality) | A synthetic workflow with normalization, idempotency, status history and SQL quality metrics. |
+| [Local AI Studio](https://github.com/kv0ntor-debug/local-ai-studio) | A localhost web interface for Ollama, with a Python gateway and HTTP smoke tests. |
+| [Python AI Lab](https://github.com/kv0ntor-debug/python-ai-lab) | A notebook for smaller Python and AI experiments. |
 
-### AURA CHECK
+I also prototype games. AURA CHECK is an early Unity project; the current portfolio focus is operational data and reliable workflows.
 
-Мобильная игра для iOS и Android о сценическом образе, реакции толпы и коротких решениях под давлением.
-
-- Unity 6 и C#;
-- короткий игровой цикл на 5–12 минут;
-- процедурная вариативность с воспроизводимыми правилами;
-- русский и английский языки;
-- первая версия без рекламы и навязчивой монетизации;
-- текущий этап — трёхночный игровой прототип с автоматическими проверками.
-
-## Как я работаю
-
-- начинаю с одной проверяемой продуктовой гипотезы;
-- ограничиваю MVP сроком и критериями готовности;
-- разделяю игровую логику, интерфейс и данные;
-- фиксирую архитектурные решения и проверяю правила тестами;
-- сначала доказываю основной цикл, затем добавляю контент и новые системы.
-
-## Инструменты
-
-`Unity` · `C#` · `Python` · `Git` · `GitHub Actions` · `iOS` · `Android`
-
-## Публичные проекты
-
-- [Python AI Lab](https://github.com/kv0ntor-debug/python-ai-lab) — пространство для практических Python-экспериментов и небольших продуктов; наполнение продолжается.
-
-Профиль развивается вместе с проектами: здесь остаются только фактические результаты и текущий статус работы.
+Русский / English
