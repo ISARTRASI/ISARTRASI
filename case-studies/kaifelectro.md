@@ -11,7 +11,7 @@ The business application code is private. This public case study describes the w
 - Customer-facing web application and Telegram entry point.
 - Technician workspace and Telegram workflow for availability, assignments and job progress.
 - Operator dashboard for dispatch, estimates, support, audit history and reporting.
-- Versioned price lists and estimates; customer confirmation before changes to an agreed scope.
+- Versioned price lists and estimates; price drafts, explicit approval and history; customer confirmation before changes to an agreed scope.
 - Separate labor and material lines; per-line warranty information and downloadable completion documents.
 - Qualification-based routing and a separate intake path for larger commercial projects.
 
@@ -44,9 +44,9 @@ Stack: Next.js, TypeScript, FastAPI, Python, SQLite and Telegram Bot API. Mac an
 
 ## Verification snapshot
 
-The internal engineering report dated 29 December 2026 records:
+The internal engineering report for the price-editor milestone dated 29 December 2026 records:
 
-- **307 passing Python tests and 8 passing Node tests**, on macOS, with a successful Next.js production build.
+- **327 passing Python tests and 8 passing Node tests**, on macOS, with a successful Next.js production build.
 - The same automated suites passed against the unpacked Mac and Windows candidate archives on Mac. This is **not** a Windows execution test.
 - Synthetic concurrency checks and negative-input tests covered duplicate actions, invalid amounts, access restrictions, qualification and order-state transitions.
 - A local synthetic dispatch scenario with 100 seeded technicians and 30 parallel requests resulted in 30 unique reservations. This is not a real-user metric or Telegram delivery SLA.
