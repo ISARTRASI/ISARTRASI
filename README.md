@@ -1,27 +1,28 @@
-# Artem Busovikov / ISARTRASI
+# Artem Busovikov | ISARTRASI
 
-I build web interfaces, Python utilities and SQL projects. My public repos include runnable examples, sample data and tests where applicable.
+I build practical software for operational workflows: order dispatch, data quality, automotive utilities and business automation. My portfolio combines runnable examples, documented business rules, synthetic datasets and automated tests.
 
-## Featured projects
+## Featured work
 
-| Project | Start here |
+| Project | Evidence |
 | --- | --- |
-| [Auto Service Studio](https://github.com/ISARTRASI/auto-service-studio) | Offline automotive assistant: CSV signal charts, SHA-256 file checks and JSON reports. No connection to the vehicle. |
-| [Operations Analysis Lab](https://github.com/ISARTRASI/operations-analysis-lab) | Tested SQLite queries, data validation checks and a [three-part SQL exercise](https://github.com/ISARTRASI/operations-analysis-lab/tree/main/sql-warmup) with expected outputs. |
-| [Identity Data Quality](https://github.com/ISARTRASI/identity-data-quality) | Python and SQLite API demo: input normalization, safe retries and status history on synthetic data. |
-| [Local AI Studio](https://github.com/ISARTRASI/local-ai-studio) | A localhost chat UI for Ollama with a Python HTTP gateway and smoke tests. |
+| **[KAIFelectro — field-service platform](case-studies/kaifelectro.md)** | Private application, public engineering case study: web and Telegram workflows, qualification-aware dispatch, versioned estimates, reporting and automated QA. Pre-production alpha. |
+| **[Identity Data Quality](https://github.com/ISARTRASI/identity-data-quality)** | Python + SQLite API demo with input normalization, idempotency, state transitions and audit history. [CI](https://github.com/ISARTRASI/identity-data-quality/actions) |
+| **[Operations Analysis Lab](https://github.com/ISARTRASI/operations-analysis-lab)** | Runnable SQL cases for repair reconciliation and driver onboarding; reference queries and checked outputs. [CI](https://github.com/ISARTRASI/operations-analysis-lab/actions) |
+| **[Auto Service Studio](https://github.com/ISARTRASI/auto-service-studio)** | Offline CSV signal visualization, SHA-256 integrity checks and JSON reporting. [CI](https://github.com/ISARTRASI/auto-service-studio/actions) |
 
-## Building now
+## Technologies
 
-A B2B product catalog built with Next.js, TypeScript and Tailwind CSS. Work in progress.
+**Application development:** Python, FastAPI, JavaScript/TypeScript, Next.js, HTML/CSS  
+**Data and analysis:** SQL, SQLite, validation, operational metrics, automated testing  
+**Integration:** Telegram Bot API, local HTTP services, Ollama  
+**Exploring:** Swift, C#, C++, Go
 
-## More projects
+## More work
 
-- [MailBot](https://github.com/ISARTRASI/operations-analysis-lab/blob/main/docs/mailbot.md): Python prototype that controls an email workflow from Telegram. Case study only; original source is not published.
-- [VPNSARAH](https://github.com/ISARTRASI/VPNSARAH): independent WireGuard Apple fork with branding and macOS build compatibility changes. The VPN implementation is upstream WireGuard.
-- [Python AI Lab](https://github.com/ISARTRASI/python-ai-lab): early Python and AI experiments.
+- [Local AI Studio](https://github.com/ISARTRASI/local-ai-studio): localhost Ollama chat UI and Python HTTP gateway; prototype.
+- [MailBot](https://github.com/ISARTRASI/operations-analysis-lab/blob/main/docs/mailbot.md): an email automation case study; original source is not published.
+- [VPNSARAH](https://github.com/ISARTRASI/VPNSARAH): independent learning fork of WireGuard Apple, with upstream attribution.
+- B2B product catalog built with Next.js, TypeScript and Tailwind CSS (private work in progress).
 
-## Stack
-
-**Used in these projects:** Python, SQL, SQLite, TypeScript, Next.js, HTML/CSS and Tailwind CSS.  
-**Exploring:** C# with Unity, C++, Go and BASIC / QBasic.
+The portfolio uses synthetic examples where appropriate and distinguishes prototypes from production deployments. AI-assisted development is disclosed in the individual projects.
