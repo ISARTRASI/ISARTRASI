@@ -2,6 +2,12 @@
 
 I build practical software for operational workflows: order dispatch, data quality, automotive utilities and business automation. My portfolio combines runnable examples, documented business rules, synthetic datasets and automated tests.
 
+## About me
+
+I have vocational training in software programming and practical experience in US freight logistics, vehicle-service operations and business documentation. Working with operational records, spreadsheets and 1C shaped my interest in systems that reduce manual work and make business rules testable.
+
+My approach is to translate operational requirements into workflows, data models and acceptance criteria, then build and test software using both manual engineering and AI-assisted development.
+
 ## Featured work
 
 | Project | Evidence |
